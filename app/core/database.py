@@ -47,3 +47,7 @@ async def get_db() -> AsyncSession:
             yield session
         finally:
             await session.close()
+
+# Для тестов
+__all__ = ["engine", "AsyncSessionLocal", "Base", "get_db"]
+

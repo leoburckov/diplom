@@ -9,7 +9,6 @@ from app.core.database import get_db
 from app.core.models import User as UserModel
 from app.schemas.user import UserCreate, UserUpdate, UserResponse
 
-# Настройка логирования
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/api/v1/users", tags=["users"])
